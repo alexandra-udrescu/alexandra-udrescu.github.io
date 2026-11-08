@@ -1,0 +1,18 @@
+# Armies shown on the site, top to bottom. One folder name from armies/ per line.
+# A line in [brackets] starts a new section in the sidebar.
+# Leave a folder out to hide it.
+
+[Warhammer 40K]
+black-templars
+grey-knights
+chaos-space-marines
+teddy-bears
+other-units
+
+[Horus Heresy]
+sons-of-horus
+imperial-fists-30k
+other-units-30k
+
+[Other]
+age-of-sigmar
